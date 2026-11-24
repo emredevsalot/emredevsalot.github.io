@@ -215,6 +215,14 @@
   const io = new IntersectionObserver((es) => es.forEach((en) => (en.isIntersecting ? play(en.target) : pause(en.target))), { threshold: 0.35 });
   document.querySelectorAll("video[data-autoplay]").forEach((v) => io.observe(v));
 
+  // ---------- press (features and interviews, from profile/press.json): a pill under the intro ----------
+  const press = S.press || [];
+  const pressEl = $("#press-hero");
+  if (press.length && pressEl) {
+    const p = press[0];
+    pressEl.innerHTML = `<a class="press-pill" href="${esc(p.url)}" target="_blank" rel="noopener"><span class="press-dot" aria-hidden="true"></span><span>Featured in <b>${esc(p.outlet)} ${esc(p.short_title)}</b><span class="press-arrow" aria-hidden="true">↗</span></span></a>`;
+  }
+
   // ---------- experience + skills ----------
   const expEl = $("#experience");
   if (expEl) expEl.innerHTML = S.experience.map((r) => `

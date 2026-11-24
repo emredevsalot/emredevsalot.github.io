@@ -30,10 +30,10 @@ window.SITE = {
  },
  "totals": {
   "lenses": 47,
-  "views": 219056226,
-  "plays": 176773148,
-  "shares": 5537096,
-  "asOf": "2026-11-11",
+  "views": 221675593,
+  "plays": 179379044,
+  "shares": 5554465,
+  "asOf": "2026-11-21",
   "awards": {
    "total": 15,
    "2nd_place": 3,
@@ -46,7 +46,7 @@ window.SITE = {
   "multiplayer": 7,
   "webLenses": 7,
   "brands": "30+",
-  "viewsPlusValue": 210000000
+  "viewsPlusValue": 220000000
  },
  "brands": [
   "Nike",
@@ -206,6 +206,16 @@ window.SITE = {
    "UX & creative direction"
   ]
  },
+ "press": [
+  {
+   "kind": "interview",
+   "title": "Developer Spotlight: Emre Ergül's Guide to Creative Challenges, from Picking an Idea to Hitting Submit",
+   "short_title": "Developer Spotlight",
+   "outlet": "Lenslist",
+   "date": "2026-11-24",
+   "url": "https://blog.lenslist.co/2026/11/24/developer-spotlight-emre-erguls-guide-to-creative-challenges-from-picking-an-idea-to-hitting-submit/"
+  }
+ ],
  "items": [
   {
    "slug": "streak",
@@ -380,9 +390,9 @@ window.SITE = {
     "game-logic"
    ],
    "stats": {
-    "plays": 1000623,
-    "shares": 12491,
-    "as_of": "2026-11-11"
+    "plays": 3606519,
+    "shares": 29860,
+    "as_of": "2026-11-21"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/f73c0cd6a9bf4aa9a389eda2a8ec2846",
