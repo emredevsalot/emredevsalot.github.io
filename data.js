@@ -29,11 +29,11 @@ window.SITE = {
   ]
  },
  "totals": {
-  "lenses": 47,
-  "views": 221675593,
-  "plays": 179379044,
-  "shares": 5554465,
-  "asOf": "2026-11-21",
+  "lenses": 52,
+  "views": 254778923,
+  "plays": 209958122,
+  "shares": 6164200,
+  "asOf": "2026-12-18",
   "awards": {
    "total": 15,
    "2nd_place": 3,
@@ -43,10 +43,10 @@ window.SITE = {
   "clientLenses": 18,
   "specs": 5,
   "youtube": 15,
-  "multiplayer": 7,
-  "webLenses": 7,
+  "multiplayer": 8,
+  "webLenses": 11,
   "brands": "30+",
-  "viewsPlusValue": 220000000
+  "viewsPlusValue": 250000000
  },
  "brands": [
   "Nike",
@@ -218,6 +218,163 @@ window.SITE = {
  ],
  "items": [
   {
+   "slug": "frozen-gifts",
+   "name": "Frozen Gifts",
+   "kind": "lens",
+   "kindLabel": "Snapchat Lens",
+   "type": "Game",
+   "desc": "A one-minute shift as Santa's helper: hold and drag a hair dryer to melt the ice off frozen toys without letting them overheat, then box each one for the sleigh. Most gifts packed wins.",
+   "tags": [
+    "game",
+    "web-lens",
+    "arcade"
+   ],
+   "tech": [
+    "game-logic",
+    "touch-controls",
+    "leaderboard"
+   ],
+   "stats": null,
+   "showStats": false,
+   "link": "https://www.snapchat.com/lens/a97b3655b21b4eb2870bc452e7d1806a",
+   "date": "2026-12-14",
+   "featured": false,
+   "featuredOrder": null,
+   "award": null,
+   "media": {
+    "poster": "media/frozen-gifts/poster.jpg",
+    "preview": "media/frozen-gifts/preview.mp4",
+    "snapcode": "media/frozen-gifts/snapcode.svg"
+   }
+  },
+  {
+   "slug": "lift-line",
+   "name": "Lift Line",
+   "kind": "lens",
+   "kindLabel": "Snapchat Lens",
+   "type": "Game",
+   "desc": "A ski-lift colour puzzle: tap chairs to send them round the plaza, where skiers in the matching colour hop on, and empty the plaza before the waiting spots jam. Three stars a level, endless levels.",
+   "tags": [
+    "game",
+    "web-lens",
+    "puzzle"
+   ],
+   "tech": [
+    "game-logic",
+    "procedural-levels",
+    "leaderboard"
+   ],
+   "stats": null,
+   "showStats": false,
+   "link": "https://www.snapchat.com/lens/5a16fb564c3d46e1844302cfc4800679",
+   "date": "2026-12-13",
+   "featured": false,
+   "featuredOrder": null,
+   "award": null,
+   "media": {
+    "poster": "media/lift-line/poster.jpg",
+    "preview": "media/lift-line/preview.mp4",
+    "snapcode": "media/lift-line/snapcode.svg"
+   }
+  },
+  {
+   "slug": "ice-ice-skate",
+   "name": "Ice Ice Skate",
+   "kind": "lens",
+   "kindLabel": "Snapchat Lens",
+   "type": "Game",
+   "desc": "A live multiplayer game on a frozen lake: Bitmojis skate and leave trails; close your trail into a loop and the ice inside breaks, dropping anyone caught in it into the water. Most catches in a minute wins.",
+   "tags": [
+    "game",
+    "multiplayer",
+    "bitmoji"
+   ],
+   "tech": [
+    "multiplayer-networking",
+    "bitmoji-avatars",
+    "snap-multiplayer-game-template",
+    "3d-scene"
+   ],
+   "stats": null,
+   "showStats": false,
+   "link": "https://www.snapchat.com/lens/9102c13bc28f4028a8339a7ed49511d6",
+   "date": "2026-12-12",
+   "featured": true,
+   "featuredOrder": 3,
+   "award": null,
+   "media": {
+    "poster": "media/ice-ice-skate/poster.jpg",
+    "preview": "media/ice-ice-skate/preview.mp4",
+    "snapcode": "media/ice-ice-skate/snapcode.svg"
+   }
+  },
+  {
+   "slug": "cocoa-to-the-brim",
+   "name": "Cocoa to the Brim",
+   "kind": "lens",
+   "kindLabel": "Snapchat Lens",
+   "type": "Game",
+   "desc": "A cozy hot-cocoa counter: hold to pour milk, cocoa and white chocolate, add the toppings to match each order card, and serve as many good cups as you can in 60 seconds. Your friends' Bitmojis are the customers.",
+   "tags": [
+    "game",
+    "web-lens",
+    "bitmoji"
+   ],
+   "tech": [
+    "game-logic",
+    "friends-integration",
+    "bitmoji-avatars",
+    "leaderboard"
+   ],
+   "stats": {
+    "plays": 1161213,
+    "shares": 4580,
+    "as_of": "2026-12-18"
+   },
+   "showStats": true,
+   "link": "https://www.snapchat.com/lens/73d4b73d816f4589937f17891307cd80",
+   "date": "2026-12-08",
+   "featured": false,
+   "featuredOrder": null,
+   "award": null,
+   "media": {
+    "poster": "media/cocoa-to-the-brim/poster.jpg",
+    "preview": "media/cocoa-to-the-brim/preview.mp4",
+    "snapcode": "media/cocoa-to-the-brim/snapcode.svg"
+   }
+  },
+  {
+   "slug": "domino-desk",
+   "name": "Domino Desk",
+   "kind": "lens",
+   "kindLabel": "Snapchat Lens",
+   "type": "Game",
+   "desc": "A cozy domino puzzle on a cluttered desk: draw a path to every star, split it into branches, watch the dominoes fill it in, then press Start and see if the chain rings the bell.",
+   "tags": [
+    "game",
+    "web-lens",
+    "puzzle"
+   ],
+   "tech": [
+    "game-logic",
+    "touch-drawing",
+    "physics",
+    "leaderboard"
+   ],
+   "stats": null,
+   "showStats": false,
+   "link": "https://www.snapchat.com/lens/4f0b78691c8842a3913413370eed1f87",
+   "date": "2026-12-03",
+   "featured": false,
+   "featuredOrder": null,
+   "award": null,
+   "media": {
+    "poster": "media/domino-desk/poster.jpg",
+    "preview": "media/domino-desk/preview.mp4",
+    "snapcode": "media/domino-desk/snapcode.svg"
+   }
+  },
+  {
    "slug": "streak",
    "name": "Streak",
    "kind": "lens",
@@ -362,8 +519,8 @@ window.SITE = {
    "showStats": false,
    "link": "https://www.snapchat.com/lens/2e1e676285ca4e5eb8ab3d0dce7e254d",
    "date": "2026-10-23",
-   "featured": true,
-   "featuredOrder": 3,
+   "featured": false,
+   "featuredOrder": null,
    "award": null,
    "media": {
     "poster": "media/circle-swarm/poster.jpg",
@@ -390,9 +547,9 @@ window.SITE = {
     "game-logic"
    ],
    "stats": {
-    "plays": 3606519,
-    "shares": 29860,
-    "as_of": "2026-11-21"
+    "plays": 7187262,
+    "shares": 49809,
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/f73c0cd6a9bf4aa9a389eda2a8ec2846",
@@ -743,9 +900,9 @@ window.SITE = {
     "face-mesh-deformation"
    ],
    "stats": {
-    "plays": 1211136,
+    "plays": 1211994,
     "shares": 3974,
-    "as_of": "2026-11-11"
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/10114d7b3a73473eaeb6a2c95786ae7e",
@@ -900,9 +1057,9 @@ window.SITE = {
     "chain-physics"
    ],
    "stats": {
-    "plays": 14993721,
-    "shares": 3676,
-    "as_of": "2026-11-11"
+    "plays": 15317762,
+    "shares": 3709,
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/214722e1ad9546fcbdac310d150e5707",
@@ -1146,9 +1303,9 @@ window.SITE = {
     "3d-head"
    ],
    "stats": {
-    "plays": 73811298,
-    "shares": 4703711,
-    "as_of": "2026-11-11"
+    "plays": 90075912,
+    "shares": 5261496,
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/b16cca190f46431eb0029a31c615757f",
@@ -1272,9 +1429,9 @@ window.SITE = {
     "pixel-shader"
    ],
    "stats": {
-    "plays": 2315146,
-    "shares": 14423,
-    "as_of": "2026-11-11"
+    "plays": 2317205,
+    "shares": 14427,
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/caf2c35c93a84119a67e5ffef66c1f97",
@@ -1498,9 +1655,9 @@ window.SITE = {
     "game-logic"
    ],
    "stats": {
-    "plays": 80739411,
-    "shares": 781415,
-    "as_of": "2026-11-11"
+    "plays": 89688326,
+    "shares": 808020,
+    "as_of": "2026-12-18"
    },
    "showStats": true,
    "link": "https://www.snapchat.com/lens/ab54939cdfa5439daa06d43199b2f48b",
